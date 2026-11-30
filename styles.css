@@ -8,7 +8,7 @@ header{min-height:78px;background:#14251f;color:#f6f1e7;display:flex;align-items
 .brand small{display:block;font-size:8px;color:#b8b9aa;margin-top:5px}
 nav{display:flex;gap:28px;font-size:12px;color:#d0d2c8}nav a:hover{color:#d6b879}#menu{display:none}
 .hero{min-height:720px;height:auto;position:relative;background:#14251f;color:#f5f0e5;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
-.hero-bg{position:absolute;inset:0;background:linear-gradient(90deg,#10231f 0%,#10231ce8 43%,#10231c55 100%),url('https://commons.wikimedia.org/wiki/Special:FilePath/%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3.%20%D0%9F%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0.%20%D0%AE%D0%B3%D0%BE-%D0%B7%D0%B0%D0%BF%D0%B0%D0%B4.%20%D0%92.%D0%9F.%D0%9C%D0%B5%D1%82%D0%B5%D0%BD%D0%BA%D0%BE%D0%B2%201898%D0%B3%20299208jpg%20e1.jpg') center/cover}
+.hero-bg{position:absolute;inset:0;background:linear-gradient(90deg,#10231f 0%,#10231ce8 43%,#10231c55 100%),url('https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=2000&q=85') center/cover}
 .hero-copy{position:relative;width:100%;max-width:none;padding:112px 12vw 150px}
 .hero-copy>small,.kicker{color:#b99b62;font-size:10px;letter-spacing:.2em;font-weight:800}
 .hero h1{font:600 clamp(54px,6.2vw,88px)/1.08 'Playfair Display',Georgia,serif;margin:28px 0 24px;max-width:100%;white-space:nowrap}
@@ -25,7 +25,8 @@ nav{display:flex;gap:28px;font-size:12px;color:#d0d2c8}nav a:hover{color:#d6b879
 .sand{background:#e8e4d9;padding:95px 0}.heading{display:flex;justify-content:space-between;align-items:end;gap:30px;margin:22px 0 40px}
 .heading p{max-width:300px;font-size:12px;line-height:1.8;color:#778077}
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.cards article{background:#f7f4ec;padding-bottom:24px;min-width:0}
-.art{height:190px;position:relative;overflow:hidden;color:#f3e7cb;font:34px 'Playfair Display',Georgia,serif;background:#293e33}.art img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}.cards article:hover .art img{transform:scale(1.04)}.art:after{content:'';position:absolute;inset:35% 0 0;background:linear-gradient(transparent,#101f19a8)}.art span{position:absolute;z-index:1;left:20px;bottom:16px}
+.art{height:190px;display:flex;align-items:end;padding:20px;color:#f3e7cb;font:34px 'Playfair Display',Georgia,serif;background:linear-gradient(135deg,#526b5b,#9c8968 50%,#293e33)}
+.art2{background:linear-gradient(135deg,#4d594e,#b38a5b 48%,#263b32)}.art3{background:linear-gradient(135deg,#344b43,#859083 45%,#b48d5d)}
 .cards article>small,.people small{display:block;color:#a17f48;font-size:9px;letter-spacing:.16em;font-weight:800;margin:22px 22px 0}
 .cards h3{font:600 21px 'Playfair Display',Georgia,serif;margin:12px 22px}.cards p{font-size:12px;line-height:1.8;color:#72796f;margin:0 22px}
 .heading h2{font-size:44px}.timeline{max-width:820px;margin-top:40px}
@@ -35,8 +36,8 @@ nav{display:flex;gap:28px;font-size:12px;color:#d0d2c8}nav a:hover{color:#d6b879
 .timeline p,.people p{font-size:12px;line-height:1.8;color:#72796f;margin:0}
 .dark{background:#172a22;color:#f4efe4;padding:95px 0}.dark h2{color:#f4efe4}.dark .heading p{color:#b5bcb0}
 .people{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.people article{border:1px solid #536156;padding:24px;display:flex;gap:16px;min-width:0;align-items:flex-start}.person-photo{width:76px;height:100px;object-fit:cover;flex:0 0 76px;border:1px solid #b99b62}
-
+.people article{border:1px solid #536156;padding:24px;display:flex;gap:16px;min-width:0}
+.people article>b{width:48px;height:48px;flex:0 0 48px;border:1px solid #b99b62;color:#d0b57b;display:grid;place-items:center;font:14px 'Playfair Display',Georgia,serif}
 .people h3{color:#f2ead9;margin:10px 0}.people p{color:#b7beb3}.people small{margin:0}
 .quiz{display:grid;grid-template-columns:1fr 1fr;gap:7vw;align-items:center}
 .quiz>div:first-child p{font-size:13px;color:#778077;line-height:1.8}
@@ -60,3 +61,27 @@ nav{display:none;position:absolute;top:68px;left:0;right:0;background:#14251f;pa
 .timeline article{grid-template-columns:95px 1fr;gap:15px}.sand,.dark{padding:75px 0}
 footer{padding-left:7vw;padding-right:7vw}.foot{flex-wrap:wrap}.foot p{width:100%;order:3;margin:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+
+/* Изображения в карточках исторических эпох */
+.art{position:relative;overflow:hidden;padding:0}
+.art img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.art:hover img{transform:scale(1.05)}
+.art span{position:absolute;left:20px;bottom:16px;color:#fff;font:34px 'Playfair Display',Georgia,serif;text-shadow:0 2px 12px #000}
+
+/* Фотогалерея */
+.gallery-section{background:#e8e4d9;padding:95px 0}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.gallery-item{position:relative;display:block;width:100%;min-width:0;height:270px;padding:0;border:0;overflow:hidden;background:#1b2b24;text-align:left;cursor:pointer}
+.gallery-item img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .45s,opacity .45s}
+.gallery-item:hover img{transform:scale(1.06);opacity:.78}
+.gallery-item>span{position:absolute;left:0;right:0;bottom:0;padding:38px 18px 18px;color:#fff;background:linear-gradient(transparent,#101f19e8)}
+.gallery-item b{display:block;font:600 19px 'Playfair Display',Georgia,serif}
+.gallery-item small{display:block;margin-top:5px;color:#e5ddc9;font-size:10px;letter-spacing:.04em}
+.lightbox{position:fixed;inset:0;z-index:20;display:none;align-items:center;justify-content:center;flex-direction:column;padding:6vw;background:#07110ff2}
+.lightbox.visible{display:flex}
+.lightbox img{display:block;max-width:min(1100px,90vw);max-height:78vh;object-fit:contain;box-shadow:0 15px 60px #0008}
+.lightbox p{color:#f4efe4;font:20px 'Playfair Display',Georgia,serif;text-align:center}
+.lightbox-close{position:absolute;top:20px;right:28px;border:0;background:none;color:#fff;font-size:42px;cursor:pointer}
+@media(max-width:800px){.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery-item{height:230px}}
+@media(max-width:520px){.gallery-grid{grid-template-columns:1fr}.gallery-item{height:250px}.gallery-section{padding:75px 0}}
