@@ -85,3 +85,30 @@ footer{padding-left:7vw;padding-right:7vw}.foot{flex-wrap:wrap}.foot p{width:100
 .lightbox-close{position:absolute;top:20px;right:28px;border:0;background:none;color:#fff;font-size:42px;cursor:pointer}
 @media(max-width:800px){.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery-item{height:230px}}
 @media(max-width:520px){.gallery-grid{grid-template-columns:1fr}.gallery-item{height:250px}.gallery-section{padding:75px 0}}
+
+
+/* Исправление карточек исторических личностей: фото не растягиваются за пределы карточек */
+.people article{
+  display:flex;
+  flex-direction:column;
+  align-items:stretch;
+  min-width:0;
+  overflow:hidden;
+}
+.people article .person-photo{
+  display:block;
+  width:100%;
+  max-width:100%;
+  height:230px;
+  min-height:230px;
+  flex:0 0 230px;
+  object-fit:cover;
+  object-position:center 25%;
+}
+.people article>div{
+  min-width:0;
+}
+@media(max-width:800px){
+  .people{grid-template-columns:1fr}
+  .people article .person-photo{height:260px;min-height:260px;flex-basis:260px}
+}
